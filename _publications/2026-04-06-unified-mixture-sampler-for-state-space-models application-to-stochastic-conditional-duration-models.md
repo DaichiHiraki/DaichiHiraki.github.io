@@ -1,11 +1,12 @@
 ---
 title: "Unified mixture sampler for state-space models: Application to stochastic conditional duration models"
 collection: publications
-category: manuscript
+category: published
 permalink: /publication/2026-unified-mixture-sampler-for-state-space-models
 excerpt: 'We propose a unified mixture sampler (UMS) that provides a universal estimation framework for nonlinear state-space models with "exp-exp" likelihood kernels.'
 date: 2026-08-01
 venue: 'Statistics & Probability Letters'
+publication_year: 2027
 paperurl: 'https://doi.org/10.1016/j.spl.2026.110925'
 citation: 'Hiraki, D., & Omori, Y. (2027). &quot;Unified mixture sampler for state-space models: Application to stochastic conditional duration models.&quot; <i>Statistics &amp; Probability Letters</i>, 240, 110925.'
 ---

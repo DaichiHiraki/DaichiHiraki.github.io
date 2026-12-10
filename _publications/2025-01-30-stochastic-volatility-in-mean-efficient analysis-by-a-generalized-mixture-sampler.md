@@ -6,8 +6,9 @@ permalink: /publication/2025-01-30-stochastic-volatility-in-mean-efficient analy
 excerpt: 'In this paper we consider the simulation-based Bayesian analysis of stochastic volatility in mean (SVM) models.'
 date: 2025-01-30
 venue: 'Journal of Econometrics'
+publication_year: 2026
 paperurl: 'https://www.sciencedirect.com/science/article/pii/S030440762500003X?via%3Dihub'
-# citation: 'Hiraki et al. (2025). &quot;Stochastic volatility in mean: Efficient analysis by a generalized mixture sampler.&quot; <i>Journal of Econometrics</i>.'
+citation: 'Hiraki, D., Chib, S., & Omori, Y. (2026). &quot;Stochastic volatility in mean: Efficient analysis by a generalized mixture sampler.&quot; <i>Journal of Econometrics</i>, 256 (Part B), 105949.'
 ---
 
 ## Abstract
