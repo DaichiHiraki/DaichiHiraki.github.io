@@ -13,4 +13,4 @@ This preliminary research note derives two upper bounds for the Pólya–Gamma d
 
 **[Download the research note (PDF)](/files/Exact_Polya_Gamma_Sampling_2026-12-23.pdf)**
 
-December 23, 2026 (updated December 26, 2026). Preliminary research note (not peer reviewed).
+December 23, 2026. Preliminary research note (not peer reviewed).
