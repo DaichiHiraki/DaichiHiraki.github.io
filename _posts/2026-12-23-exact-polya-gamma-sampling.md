@@ -9,8 +9,8 @@ tags:
   - Pólya–Gamma distribution
 ---
 
-Pólya–Gamma data augmentation often requires simulation with noninteger shape parameters. This preliminary research note establishes two global density bounds for the Pólya–Gamma distribution and describes their use in a rejection sampler for arbitrary positive shape parameters. The bounds provide justification for proposals studied by Windle, Polson and Scott (2014) and Linderman (2016).
+This preliminary research note derives two upper bounds for the Pólya–Gamma density and uses them in rejection sampling for any positive shape parameter. The first bound justifies the use of an inverse Gaussian proposal. The second allows large candidate values to be rejected before evaluating the alternating series for the density.
 
 **[Download the research note (PDF)](/files/Exact_Polya_Gamma_Sampling_2026-12-23.pdf)**
 
-December 23, 2026. Preliminary research note (not peer reviewed).
+December 23, 2026 (updated December 26, 2026). Preliminary research note (not peer reviewed).
